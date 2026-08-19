@@ -1,6 +1,6 @@
 {
-  "version": "0.7.1",
-  "download_url": "https://raw.githubusercontent.com/ShruggedKIRO/forcebox-dm-updates/main/releases/ForceBoxDM_Update_0.7.1.zip",
-  "sha256": "81bd3e9ee5adcfedb50514436fcb0b5b47a040e879eb01f187fac6ec3c85de19",
-  "notes": "Bootstrap release: permanently connects ForceBox DM to its GitHub update channel."
+  "version": "0.8.0",
+  "download_url": "https://raw.githubusercontent.com/ShruggedKIRO/forcebox-dm-updates/main/releases/ForceBoxDM_Update_0.8.0.zip",
+  "sha256": "e97c90693fb281b0508376b9c6f8f323ceb6c808313bf9f00a0dfd8647927356",
+  "notes": "ForceBox fantasy-tech theme, larger adjustable text, persistent campaign save/load, D&D-style character sheet foundation, and cleaner action parsing."
 }
